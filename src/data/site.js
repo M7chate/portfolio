@@ -1,11 +1,11 @@
 // Edite aqui: contactos e redes sociais. Deixe "" para esconder um link.
 export const site = {
   name: 'Ayram Muchate',
-  email: 'm7chate@gmail.com',
+  email: 'ayrammuchate0@gmail.com',
   github: 'https://github.com/M7chate',
   linkedin: 'https://www.linkedin.com/in/ayram-muchate-2200753b0',   // ex.: 'https://www.linkedin.com/in/o-seu-perfil'
   instagram: 'https://www.instagram.com/_ethereal.ayram',  // ex.: 'https://www.instagram.com/o-seu-perfil'
-  whatsapp: '258860836386',   // formato internacional, só dígitos: '258XXXXXXXXX'
+  whatsapp: '258845107126',   // formato internacional, só dígitos: '258XXXXXXXXX'
   photo: '/ayram.jpg',      // caminho opcional da foto, ex.: '/ayram.jpg' (coloque em /public)
 }
 
